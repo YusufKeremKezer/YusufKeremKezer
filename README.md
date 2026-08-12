@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Yusuf Kerem Kezer</h1>
-<h3 align="center">Passionate AI learner</h3>
+<h3 align="center">AI Engineer</h3>
 
-- 🌱 I’m currently learning **NLP**
 
 - 📫 How to reach me **yusufkeremkezer@gmail.com**
 
