@@ -1,6 +1,11 @@
-<h1 align="center">Hi 👋, I'm Yusuf Kerem Kezer</h1>
-<h3 align="center">AI Engineer</h3>
+<h1 align="center">Hi 👋, I'm <span style="color: #2E86C1;">Yusuf Kerem Kezer</span> 🚀</h1>
+<h3 align="center">✨ AI Engineer ✨</h3>
 
+<p align="center">
+  <em>Passionate about Artificial Intelligence, Machine Learning, and Building Smart Solutions 🤖💡</em>
+</p>
+
+---
 
 - 📫 How to reach me **yusufkeremkezer@gmail.com**
 
